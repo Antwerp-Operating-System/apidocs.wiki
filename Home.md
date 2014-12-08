@@ -23,6 +23,15 @@ This example is a hello-world implementation of an OAuth Authorisation code gran
 https://github.com/Antwerp-Operating-System/nodejs_expressjs_oauth
 
 
+### Polymer example
+#### summary
+This example shows how to use OAuth using an Implicit Grant Type.
+It is less secure, and should be used for read-only access to the API. It does not require a backend - runs completely in the browser.
+
+#### code
+https://github.com/Antwerp-Operating-System/js_polymer_oauth
+
+
 ## Contributing
 You are encouraged to contribute to this repository. Please issue a pull-request on the repo you want to contribute to, and we will review your changes.
 
