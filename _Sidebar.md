@@ -1,4 +1,4 @@
 [[Home]]
-* [[Examples|Home#examples]]
- * [[NodeJS+express|Home#nodejs--express-authentication-example]]
- * [[Polymer|Home#polymer-example]]
+[[Examples|Examples]]
+ * [[NodeJS+express|Examples#nodejs--express-authentication-example]]
+ * [[Polymer|Examples#polymer-example]]
