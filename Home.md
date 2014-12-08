@@ -12,7 +12,7 @@ You will need :
 * First and Lastname of the person requesting access
 * A copy of your EID data (PDF)
 
-## Getting started
+## Examples
 We have compiled some examples to get started
 
 ### NodeJS + Express authentication example
