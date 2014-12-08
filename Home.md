@@ -1,6 +1,6 @@
 # AOS API Docs
 
-Here we will post the documentation of the AOS publicly available API's.
+Welcome to the official documentation of the AOS publicly available API's.
 
 ## Getting OAuth access
 You will need an OAuth keypair (client ID and client secret) - which can be obtained by filling in this form http://opendata.antwerpen.be/aanvraag-token
@@ -11,3 +11,20 @@ You will need :
 * Application name. Supply a sort name for your application. Application names are on a first come first serve basis.
 * First and Lastname of the person requesting access
 * A copy of your EID data (PDF)
+
+## Getting started
+We have compiled some examples to get started
+
+### NodeJS + Express authentication example
+#### summary
+This example is a hello-world implementation of an OAuth Authorisation code grant. It can be used to use the identity of a user in your app, and have your app perform API calls in the users' name.
+
+#### code
+https://github.com/Antwerp-Operating-System/nodejs_expressjs_oauth
+
+
+## Contributing
+You are encouraged to contribute to this repository. Please issue a pull-request on the repo you want to contribute to, and we will review your changes.
+
+## Disclaimer
+All offered services are subject to the AOS disclaimer, which can be found here : http://opendata.antwerpen.be/gebruiksvoorwaarden-en-privacybeleid
