@@ -12,6 +12,15 @@ You will need :
 * First and Lastname of the person requesting access
 * A copy of your EID data (PDF)
 
+## Using your OAuth tokens
+We have compiled a little HOWTO right here : https://github.com/Antwerp-Operating-System/apidocs/wiki/API-Reference
+
+## API index
+
+Name  | Description
+------------- | -------------
+https://services.antwerpen.be/api/user/0.0.1/me  | Returns information about the currently logged in user
+
 ## Contributing
 You are encouraged to contribute to this repository. Please issue a pull-request on the repo you want to contribute to, and we will review your changes.
 
