@@ -1,6 +1,31 @@
-#OAuth flow
-There are 2 flows available, the ```Authorization Code Grant``` and the ```Implicit Grant``` We will describe each flow below.
 
+## API index
+
+The services base endpoint is ```https://services.antwerpen.be/api``` 
+
+Following endpoints are available
+
+Service Name  | Description
+------------- | -------------
+user  | Returns information about the currently logged in user
+
+Before accessing a service endpoint, you should have an OAuth bearer token to add in the header of your request.
+The token allows you to make requests to the API on a behalf of a user.
+You must pass the token in the Authorization header.
+
+```
+Authorization: Bearer xxxxxxxxxxxxxxxxxxxxx
+```
+
+For example, in curl you can set the Authorization header like this:
+
+```
+curl -H "Authorization: Bearer OAUTH-TOKEN" https://services.antwerpen.be/api/user/0.0.1/me
+```
+
+
+#Starting your OAuth flow
+There are 2 flows available, the ```Authorization Code Grant``` and the ```Implicit Grant``` We will describe each flow below.
 
 ## Authorisation code grant
 This grant is suitable where the resource owner is a user and they are using a client which is allows a user to interact with a website in a browser. 
@@ -60,19 +85,6 @@ Upon success - you will receive a JSON payload containing the access_token.
 
 ### 4. Use the access token to access the API
 
-The access token allows you to make requests to the API on a behalf of a user.
-You must pass the token in the Authorization header.
-
-```
-Authorization: Bearer xxxxxxxxxxxxxxxxxxxxx
-```
-
-For example, in curl you can set the Authorization header like this:
-
-```
-curl -H "Authorization: Bearer OAUTH-TOKEN" https://services.antwerpen.be/api/user/0.0.1/me
-```
-
 
 ## Implicit grant
 The purpose of the implicit grant is for use by clients which are not capable of keeping the client’s own credentials secret; for example a JavaScript only application. ( http://alexbilbie.com/2013/02/a-guide-to-oauth-2-grants/ )
@@ -106,17 +118,4 @@ URL parameters
  * expires_in : validity of the token in seconds
 
 ### 3. Use the access token to access the API
-
-The access token allows you to make requests to the API on a behalf of a user.
-You must pass the token in the Authorization header.
-
-```
-Authorization: Bearer xxxxxxxxxxxxxxxxxxxxx
-```
-
-For example, in curl you can set the Authorization header like this:
-
-```
-curl -H "Authorization: Bearer OAUTH-TOKEN" https://services.antwerpen.be/api/user/0.0.1/me
-```
 
