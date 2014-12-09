@@ -3,4 +3,4 @@
  * [[NodeJS+express|Examples#nodejs--express-authentication-example]]
  * [[Polymer|Examples#polymer-example]]
 * [[API Reference]]
- * [[/api/user]]
+ * [[user]]
