@@ -7,7 +7,7 @@ Following endpoints are available
 
 Service Name  | Description
 ------------- | -------------
-[[user|/user]]  | Returns information about the currently logged in user
+[[/user|user]]  | Returns information about the currently logged in user
 
 Before accessing a service endpoint, you should have an OAuth bearer token to add in the header of your request.
 The token allows you to make requests to the API on a behalf of a user.
