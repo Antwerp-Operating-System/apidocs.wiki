@@ -45,7 +45,7 @@ Parameters
  Example:
  
  ```
- <a href="https://services.antwerpen.be/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A9000%2Findex.html&amp;scope=&amp;response_type=code&amp;client_id=xxxxxxxxxxxxxxxxxxxx">&gt; Aanmelden met A-profiel</a>
+ <a href="https://services.antwerpen.be/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A3000%2Fcallback&scope=&response_type=code&client_id=xxxxxxxxxxxxxxxxxxxx">&gt; Aanmelden met A-profiel</a>
  ```
 
 ### 2. services.antwerpen.be redirects back to your site 
@@ -101,7 +101,7 @@ Parameters
 Example:
  
  ```
- <a href="https://services.antwerpen.be/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A9000%2Findex.html&amp;scope=&amp;response_type=token&amp;client_id=xxxxxxxxxxxxxxxxxxxx">&gt; Aanmelden met A-profiel</a>
+ <a href="https://services.antwerpen.be/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A3000%2Fcallback&scope=&response_type=code&client_id=xxxxxxxxxxxxxxxxxxxx">&gt; Aanmelden met A-profiel</a>
  ```
 
 
