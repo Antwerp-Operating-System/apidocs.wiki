@@ -209,6 +209,16 @@ curl --header "Content-Type:application/json" -r "Accept: application/json" --he
 
 **Example result:**
 ```
+Status Code: 200 OK
+Access-Control-Allow-Headers: X-Application-Id
+Access-Control-Allow-Methods: POST, GET
+Access-Control-Allow-Origin: [URL]
+Connection: Keep-Alive
+Content-Length: 1751
+Content-Type: application/json; charset=utf-8
+Date: Mon, 12 Jan 2015 12:18:59 GMT
+Keep-Alive: timeout=5, max=100
+
 {
   "success": true / false,
   "data": [],
