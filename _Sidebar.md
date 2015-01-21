@@ -4,3 +4,4 @@
  * [[Polymer|Examples#polymer-example]]
 * [[API Reference]]
  * [[user]]
+ * [[search]]
