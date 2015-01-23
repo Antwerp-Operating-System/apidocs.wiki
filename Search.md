@@ -12,7 +12,7 @@
 About: The Search API will let you access the search engine on http://www.antwerpen.be. It will display all results from this platform, but you will also be able to add/update/delete content, if it is **owned** by you.
 
 
-*notice: for these actions you will need a OAuth token - which can be obtained by filling in this form http://opendata.antwerpen.be/aanvraag-token .
+* **notice**: for these actions you will need a OAuth token - which can be obtained by filling in this form http://opendata.antwerpen.be/aanvraag-token .
 
 ##<a name="search_docs"></a>Search documents
 
