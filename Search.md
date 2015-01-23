@@ -249,4 +249,4 @@ Keep-Alive: timeout=5, max=100
 }
 ```
 
-***Notice:** when no matching post is found, it will return a **http 404-error**.
+* **Notice:** when no matching post is found, it will return a **http 404-error**.
