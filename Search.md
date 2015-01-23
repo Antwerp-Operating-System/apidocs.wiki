@@ -205,7 +205,7 @@ PUT search/0.0.1/documents/[id]
 ```
 curl --header "Content-Type:application/json" -r "Accept: application/json" --header "Authorization: [OAUTH TOKEN]" -X PUT -d '{"app": "kanalen", "groupfield": "astad", "id": "id_1", "lastmodified": "", "site": "astad", "summary": "test summary - 3", "body": "this is some text - 3", "thumbnail": "https://assetsbeta.antwerpen.be/srv/assets/api/image/fabc995a-b9ef-446e-acde-07aed54f6260/Bell_klein.jpg", "title": "Title", "url": "/kanalen/selectiecentrum-stad-antwerpen", "keywords":["kw1", "kw2"], "categories": [], "languages": ["nl"]}' http://services.antwerpen.be/search/0.0.1/documents/[id]
 ```
-***Notice:** If **fields** are **ommited** in the JSON input array, the ommited fields will become **EMPTY** in the **saved result**!
+* **Notice:** If **fields** are **ommited** in the JSON input array, the ommited fields will become **EMPTY** in the **saved result**!
 
 **Example result:**
 ```
