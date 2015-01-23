@@ -155,7 +155,7 @@ Keep-Alive: timeout=5, max=100
 ##<a name="delete_docs"></a>Delete documents from Search
 Delete an existing document from Solr, by passing the post_id through the call.
 
-***Notice**: You need to be authenticated to be able to execute this action, otherwise you will receive a **http 401-error**.
+* **Notice** : You need to be authenticated to be able to execute this action, otherwise you will receive a  **http 401-error**.
 ```
 DELETE search/0.0.1/documents/[id]
 ```
