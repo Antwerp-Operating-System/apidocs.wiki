@@ -194,7 +194,7 @@ Keep-Alive: timeout=5, max=100
 
 Update an existing document on Solr, by passing an (existing) id and JSON postdata to the call.
 
-***Notice**: You need to be authenticated to be able to execute this action, otherwise you will receive a **http 401-error**.
+* **Notice:** You need to be authenticated to be able to execute this action, otherwise you will receive a **http 401-error** .
 
 
 ```
